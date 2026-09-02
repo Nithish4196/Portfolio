@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-cyan: #c9a227; /* gold */
+  --color-brand-blue: #a38018; /* darker gold */
+  --color-brand-dark: #121212;
+  --color-brand-darker: #0a0a0a;
+  --color-brand-card: rgba(18, 18, 18, 0.8);
+  --color-brand-border: rgba(201, 162, 39, 0.3); /* gold border */
+
+  --font-inter: 'Inter', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-brand-darker text-gray-300 font-inter m-0 p-0 overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair font-bold text-white tracking-wide;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #fceb9c 0%, #c9a227 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, #c9a227 0%, #9e7b13 100%);
+  }
+
+  .glass-card {
+    @apply bg-brand-card backdrop-blur-xl border border-brand-border rounded-2xl;
+  }
+
+  .glass-nav {
+    @apply bg-brand-darker/90 backdrop-blur-lg border-b border-brand-border;
+  }
+  
+  .glow-hover:hover {
+    box-shadow: 0 0 20px rgba(201, 162, 39, 0.2);
+  }
+
+  .diagonal-divider-top {
+    clip-path: polygon(0 4vw, 100% 0, 100% 100%, 0 100%);
+    margin-top: -4vw;
+    padding-top: calc(4vw + 6rem);
+  }
+
+  .diagonal-divider-bottom {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 4vw), 0 100%);
+    margin-bottom: -4vw;
+    padding-bottom: calc(4vw + 6rem);
+  }
+}
