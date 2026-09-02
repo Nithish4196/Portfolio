@@ -7,14 +7,14 @@ const Projects = () => {
       title: "CAREERPILOT",
       description: "A full-stack AI-powered career guidance platform providing personalized career planning, resume scoring, job recommendations, skill tracking, and AI-driven interview preparation.",
       link: "https://careerpilot-ai-nu.vercel.app/",
-      image: "/careerpilot.png",
+      image: `${import.meta.env.BASE_URL}careerpilot.png`,
       tags: ["Next.js", "Firebase", "Gemini AI"]
     },
     {
       title: "TASKPILOT",
       description: "A full-stack enterprise task management and team collaboration platform featuring role-based dashboards, structured project delegation, and a multi-tiered submission and review pipeline.",
       link: "https://task-pilot-rosy.vercel.app/",
-      image: "/taskpilot.png",
+      image: `${import.meta.env.BASE_URL}taskpilot.png`,
       tags: ["React", "Supabase", "Tailwind CSS"]
     }
   ];

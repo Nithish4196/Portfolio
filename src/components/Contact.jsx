@@ -67,7 +67,7 @@ const Contact = () => {
                         <h4 className="font-bold text-white mb-2">Full Profile</h4>
                         <p className="text-xs text-gray-500 mb-4">Download my complete resume for detailed insights and history.</p>
                         <a
-                           href="/Resume_1.pdf"
+                           href={`${import.meta.env.BASE_URL}Resume_1.pdf`}
                            target="_blank" rel="noreferrer"
                            className="inline-flex items-center justify-center space-x-2 bg-gradient-primary text-white font-semibold px-8 py-3 rounded-full transition-colors w-full"
                         >

@@ -59,7 +59,7 @@ const Hero = () => {
           <div className="relative mt-12 lg:mt-0 flex justify-center">
             <div className="flex flex-col items-center justify-center text-center space-y-8">
               <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-brand-darker border-4 border-brand-cyan flex items-center justify-center overflow-hidden shadow-[0_0_40px_rgba(0,242,254,0.3)]">
-                 <img src="/profile.png" alt="Nithish R" className="w-full h-full object-cover" />
+                 <img src={`${import.meta.env.BASE_URL}profile.png`} alt="Nithish R" className="w-full h-full object-cover" />
               </div>
               <div className="space-y-2">
                  <h3 className="text-2xl sm:text-3xl font-bold">Code. Build. <span className="text-brand-cyan">Innovate.</span></h3>
